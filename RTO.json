@@ -263,6 +263,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M465A.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/DYNAMICS/MODULES.DYNAMICS.M465A-Reverb-Module/PINOUTS/M465A.pins.json"
  }
 }
